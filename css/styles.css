@@ -1,0 +1,13 @@
+.link {
+    color: darkblue;
+}
+
+.link:hover {
+    background-color: yellow;
+}
+.link:active {
+    color: red;
+}
+.link:focus {
+    color: orange;
+}
